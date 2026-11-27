@@ -1,35 +1,27 @@
-<h1 align="center">No Need To Talk About Tools</h1>
+# Overacting Tools
 
-<p align="center">
-  <img src="docs/img/photo.png" alt="Logo" width="200"/>
-</p>
+## Principle
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-</p>
+> Just write it down your idea in there.
 
 ---
 
-## What is this?
+## Q&A
 
-> This repo is not which tools what I am using.
+### Q: What is this?
 
-**I create them.**
+### A: ...
 
-### **It have be 3 rules**
+### Q: Why are you wasting your time on that?
 
-- One tool, one file.
-- No third party library.
-- Keep it simple.
+### A: ...
 
-> [!WARNING]
-> Some tools may require additional dependencies or a specific environment, so they may not run on your machine. 🙏
+### Q: Who does even need your work?
 
----
-
-## Why?
-
-Because I want to test everything and share to y'all the programmers. 
+### A: ...
 
 ---
+
+## LICENSE
+
+[LICENSE](https://github.com/lutherhistory/overact/blob/main/LICENSE)
