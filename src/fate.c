@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include <time.h>
+#include <unistd.h>
 
 int main(int argc, char **argv) {
     if (argc < 2) {
@@ -11,7 +11,7 @@ int main(int argc, char **argv) {
     }
 
     else {
-	srand(time(0));
+	srand(getpid());
 
 	int rnd = rand() % (argc - 1) + 1;
 
